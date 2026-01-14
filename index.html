@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fanni Jo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .image-container {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+      width: 1000px; /* أقصى عرض للصورة */
+    }
+
+    .image-container img {
+      width: 1000px; /* الصورة بحجم مناسب للشاشة */
+      height: 120vh;
+      display: block;
+    }
+
+    .text-content {
+      position: absolute;
+      top: 60%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%; /* النص داخل حدود الصورة */
+      color: #000000;
+      text-shadow: 1px 1px 2px rgba(255,255,255,0.6);
+    }
+
+    .text-content h1 {
+      font-size: 3.5vw; /* تكبير الخط */
+      margin-bottom: 15px;
+    }
+
+    .text-content p {
+      font-size: 2.4vw; /* تكبير الخط */
+      line-height: 0.9;
+    }
+
+    .buttons {
+      margin-top: 40px;
+      display: flex;
+      gap: 130px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* تعديل الزر ليكون نفس الحجم تمامًا */
+    .buttons a {
+      display: flex;
+      justify-content: center;
+      align-items: left;
+      width: 150px;   /* نفس العرض لكل الزرين */
+      height: 200px;   /* نفس الارتفاع لكل الزرين */
+      background-color: transparent; /* بدون خلفية */
+    }
+   .buttons b {
+      display: flex;
+      justify-content: center;
+      align-items: left;
+      width: 180px;   /* نفس العرض لكل الزرين */
+      height: 210px;   /* نفس الارتفاع لكل الزرين */
+      background-color: transparent; /* بدون خلفية */
+    }
+    .buttons a img {
+      max-width: 150%;
+      max-height: 70%;
+      object-fit: contain; /* الصورة تتناسب داخل الزر */
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+.buttons b img {
+      max-width: 150%;
+      max-height: 65%;
+      object-fit: contain; /* الصورة تتناسب داخل الزر */
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+
+    .buttons a img:hover {
+      transform: scale(1.05);
+    }
+ .buttons b img:hover {
+      transform: scale(1.05);
+    }
+
+
+    /* الهواتف الصغيرة */
+    @media (max-width: 480px) {
+      .text-content h1 {
+        font-size: 5vw;
+      }
+      .text-content p {
+        font-size: 2.4vw;
+      }
+      .buttons a {
+        width: 200px;
+        height: 150px;
+      }
+@media (max-width: 480px) {
+      .text-content h1 {
+        font-size: 5vw;
+      }
+      .text-content p {
+        font-size: 2.4vw;
+      }
+      .buttons b {
+        width: 200px;
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="image-container">
+    <img src="https://i.imgur.com/ghVOUTX.png" alt="خلفية Fanni Jo">
+    
+    <div class="text-content">
+<br></br>
+      <h1>من نحن؟</h1>
+      <p>
+        نحن فنّي جو، وجهتك الذكية للحصول على كافة الخدمات المنزلية بجودة واحترافية.  
+        انطلقنا لنريحك من عناء البحث عن الفنيين والمختصين، لنجمع لك أفضل الكوادر في منصة واحدة تضمن لك السرعة، والإتقان في كل زاوية من منزلك.<br><br>
+        ثقتكم هي بوصلتنا، وخدمتكم هي شغفنا الدائم
+<br></br>
+<b><h><br>
+إضغط للتحميل</br></h></b>
+      </p>
+
+      <div class="buttons">
+        <b href="https://play.google.com/store/apps/details?id=com.webviewgold.fannijo" target="_blank">
+
+          <img src="https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png" alt="تحميل للأندرويد">
+        </b>
+        <a href="https://apps.apple.com/jo/app/fanni-jo/id6751432782" target="_blank">
+          <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="تحميل للآيفون">
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
